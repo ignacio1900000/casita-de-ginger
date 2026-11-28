@@ -1,0 +1,16 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+*.swp
+
+# Netlify CLI (si se usa localmente)
+.netlify/
+
+# Archivos de entrega que no van al repositorio
+*.zip
+*.rar
