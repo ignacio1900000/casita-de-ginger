@@ -2,7 +2,7 @@
 
 > Pastelería temática en Chillán, Chile: **¡donde la Navidad se vive todo el año!**
 
-**🔗 Sitio publicado en Netlify:** https://REEMPLAZAR-CON-TU-SITIO.netlify.app
+**🔗 Sitio publicado en Netlify:** [https://REEMPLAZAR-CON-TU-SITIO.netlify.app](https://gingerbread-house.netlify.app)
 **📁 Repositorio:** https://github.com/ignacio1900000/casita-de-ginger
 
 ![Portada del sitio en escritorio](docs/captura-escritorio.jpg)
